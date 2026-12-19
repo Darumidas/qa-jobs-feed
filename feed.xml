@@ -6,192 +6,185 @@
     <atom:link href="https://darumidas.github.io/qa-jobs-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>QA Lead · Test Lead · Test Manager · Scrum Master · Senior QA — Remote / Madrid</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:34:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:59:43 GMT</lastBuildDate>
     <ttl>240</ttl>
     <generator>JoseAI JobFeed v2.0</generator>
-    <!-- 35 jobs -->
+    <!-- 31 jobs -->
 
-  <item>
-    <title>Senior QA Engineer</title>
-    <link>https://jobicy.com/jobs/155766-senior-qa-engineer-3</link>
-    <description>About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world’s growing number of Digital Entrepreneurs in the... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/155766-senior-qa-engineer-3</guid>
-  </item>
   <item>
     <title>Senior Quality Engineer</title>
     <link>https://jobicy.com/jobs/154871-senior-quality-engineer-3</link>
     <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/154871-senior-quality-engineer-3</guid>
   </item>
   <item>
     <title>Upstart: Senior Engineering Manager, Site Reliability</title>
     <link>https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability</guid>
-  </item>
-  <item>
-    <title>Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, UK)</title>
-    <link>https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-uk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
-    <description>Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observabil... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-uk</guid>
-  </item>
-  <item>
-    <title>Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, Spain)</title>
-    <link>https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-spain?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
-    <description>Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-spain</guid>
   </item>
   <item>
     <title>Principal QA Engineer/ QA Manager</title>
     <link>https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager</link>
     <description>About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide,... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager</guid>
   </item>
   <item>
     <title>Grafana Labs: Engineering Manager - Grafana Infrastructure | USA | Remote</title>
     <link>https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-usa-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observabili... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-usa-remote</guid>
-  </item>
-  <item>
-    <title>Airbnb: Engineering Manager, Marketing Technology</title>
-    <link>https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link>
-    <description>Headquarters: United States - Remote Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. T... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology</guid>
-  </item>
-  <item>
-    <title>Airbnb: Engineering Manager, External Search &amp; AI Optimization</title>
-    <link>https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link>
-    <description>Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Communi... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization</guid>
   </item>
   <item>
     <title>Senior QA Engineer</title>
     <link>https://jobicy.com/jobs/161629-senior-qa-engineer-4</link>
     <description>Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/161629-senior-qa-engineer-4</guid>
   </item>
   <item>
     <title>Senior Quality Assurance Engineer</title>
     <link>https://jobicy.com/jobs/167730-senior-quality-assurance-engineer</link>
     <description>OUR MISSION IS TO ENABLE EVERYONE TO BUILD WEALTH We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/167730-senior-quality-assurance-engineer</guid>
   </item>
   <item>
     <title>Senior QA Engineer (Manual)</title>
     <link>https://jobicy.com/jobs/167612-senior-qa-engineer-manual</link>
     <description>Who we are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/167612-senior-qa-engineer-manual</guid>
+  </item>
+  <item>
+    <title>Senior QA Engineer</title>
+    <link>https://jobicy.com/jobs/155766-senior-qa-engineer-3</link>
+    <description>About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world’s growing number of Digital Entrepreneurs in the... [Jobicy 🌐]</description>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
+    <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/155766-senior-qa-engineer-3</guid>
   </item>
   <item>
     <title>Maven Clinic: Senior Engineering Manager, Infrastructure</title>
     <link>https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world&#x27;s largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women&#x27;s and family health programs spanning fertility and family building, maternity and newborn care, pa... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure</guid>
   </item>
   <item>
     <title>Reddit: Engineering Manager, Ranking Platform</title>
     <link>https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ranking-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ranking-platform</guid>
-  </item>
-  <item>
-    <title>Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, Ireland)</title>
-    <link>https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-ireland?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
-    <description>Headquarters: Republic of Ireland (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and obser... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-ireland</guid>
   </item>
   <item>
     <title>Grafana Labs: Engineering Manager - Grafana Infrastructure (Remote, Canada)</title>
     <link>https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-canada?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: Canada (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to A... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/grafana-labs-engineering-manager-grafana-infrastructure-remote-canada</guid>
   </item>
   <item>
     <title>Cashmere Lab Testing &amp; Quality Leader</title>
     <link>https://jobicy.com/jobs/155209-cashmere-lab-testing-quality-leader</link>
     <description>ABOUT QUINCE Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/155209-cashmere-lab-testing-quality-leader</guid>
   </item>
   <item>
     <title>GitLab: Engineering Manager, Dedicated Integrations</title>
     <link>https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software ... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-dedicated-integrations</guid>
   </item>
   <item>
     <title>GitLab: Engineering Manager, Architecture Engineering: Async</title>
     <link>https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
     <description>Headquarters: Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more ... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/gitlab-engineering-manager-architecture-engineering-async</guid>
-  </item>
-  <item>
-    <title>Senior QA Engineer – US Remote</title>
-    <link>https://jobicy.com/jobs/159357-senior-qa-engineer-us-remote</link>
-    <description>What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
-    <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/159357-senior-qa-engineer-us-remote</guid>
   </item>
   <item>
     <title>Engineering Manager – Canada</title>
     <link>https://jobicy.com/jobs/151633-engineering-manager-canada</link>
     <description>Hi 👋🏾, I’m Abhik, Ashby’s Co-Founder and VP of Engineering. We’re looking for a great (former) engineer who built impressive products and now builds teams of great engineers. Ashby’s success... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/151633-engineering-manager-canada</guid>
   </item>
   <item>
     <title>Engineering Manager – UK</title>
     <link>https://jobicy.com/jobs/151620-engineering-manager-uk</link>
     <description>Hi 👋 I’m Colin, Director of Engineering, Europe. How do you feel about software engineers writing product specs, making product decisions, and not breaking down projects into individual tickets? If... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/151620-engineering-manager-uk</guid>
   </item>
   <item>
     <title>Engineering Manager – Americas</title>
     <link>https://jobicy.com/jobs/151638-engineering-manager-americas</link>
     <description>Hi 👋🏾, I’m Abhik, Ashby’s Co-Founder and VP of Engineering. We’re looking for a great (former) engineer who built impressive products and now builds teams of great engineers. Ashby’s success... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/151638-engineering-manager-americas</guid>
   </item>
   <item>
     <title>Mercury: Engineering Manager - Bank Accounts</title>
     <link>https://weworkremotely.com/remote-jobs/mercury-engineering-manager-bank-accounts?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</link>
     <description>Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Roman aqueducts quietly carried water across cities and made daily life possible. Their value was not in the structures themselves, but in everything they enabled. The Bank Accounts team plays a similar role at Mercury. We build the foundation for depository accounts*: managing money held in Mercu... [WeWorkRemotely 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">wwr-https://weworkremotely.com/remote-jobs/mercury-engineering-manager-bank-accounts</guid>
   </item>
   <item>
     <title>Engineering Manager – EU</title>
     <link>https://jobicy.com/jobs/150687-engineering-manager-eu</link>
     <description>Hi 👋 I’m Colin, Director of Engineering, Europe. How do you feel about software engineers writing product specs, making product decisions, and not breaking down projects into individual tickets? If... [Jobicy 🌐]</description>
-    <pubDate>Fri, 18 Dec 2026 19:34:33 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 12:59:43 GMT</pubDate>
     <guid isPermaLink="false">jobicy-https://jobicy.com/jobs/150687-engineering-manager-eu</guid>
   </item>
   <item>
-    <title>Senior Security Engineering Manager (Relocation Supported) — Ebury [📍 Madrid]</title>
-    <link>https://www.adzuna.es/details/6009523274?utm_medium=api&amp;utm_source=521e0734</link>
-    <description>Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to ... [Adzuna 🔗]</description>
-    <pubDate>Fri, 18 Dec 2026 11:30:25 GMT</pubDate>
-    <guid isPermaLink="false">adzuna-6009523274</guid>
+    <title>Senior Test Engineer — Axelera AI [📍 Madrid]</title>
+    <link>https://www.adzuna.es/details/6010436841?utm_medium=api&amp;utm_source=521e0734</link>
+    <description>About UsAxelera AI builds the most power-efficient AI inference hardware and software on the market, from the edge to the data center. Our Digital In-Memory Computing architecture powers the Metis platform, the Europa AIPU for multi-user generative AI and computer vision, and our third-generation Titania architecture for data-center inference, all running on one Voyager SDK. For customers, that me... [Adzuna 🔗]</description>
+    <pubDate>Sat, 19 Dec 2026 02:31:50 GMT</pubDate>
+    <guid isPermaLink="false">adzuna-6010436841</guid>
+  </item>
+  <item>
+    <title>Engineering Manager — Prima [📍 Madrid]</title>
+    <link>https://www.adzuna.es/details/6010435468?utm_medium=api&amp;utm_source=521e0734</link>
+    <description>Join to apply for the Engineering Manager (Conversion) role at PrimaJoin to apply for the Engineering Manager (Conversion) role at PrimaAre you looking for a new challenge? Fancy helping us shape the future of motor insurance? Prima could be the place for you.Since , we&#x27;ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price. Our sto... [Adzuna 🔗]</description>
+    <pubDate>Sat, 19 Dec 2026 02:31:41 GMT</pubDate>
+    <guid isPermaLink="false">adzuna-6010435468</guid>
+  </item>
+  <item>
+    <title>Quality Assurance Manager — DHV Technology [📍 Madrid]</title>
+    <link>https://www.adzuna.es/details/6010433982?utm_medium=api&amp;utm_source=521e0734</link>
+    <description>Join DHV Technology and Be Part of the Vanguard in Space TechnologyLaunch your career with a company that&#x27;s building the future beyond Earth.AtDHV Technology, our mission is clear:to accelerate space exploration by delivering innovative power solutions that drive missions across the globe. We are a Spanish company headquartered in Málaga, with a strong international presence and a leading position... [Adzuna 🔗]</description>
+    <pubDate>Sat, 19 Dec 2026 02:31:29 GMT</pubDate>
+    <guid isPermaLink="false">adzuna-6010433982</guid>
+  </item>
+  <item>
+    <title>Quality Assurance Manager - €60.000 A Year — Tenth Revolution Group [📍 Madrid]</title>
+    <link>https://www.adzuna.es/details/6010431095?utm_medium=api&amp;utm_source=521e0734</link>
+    <description>We are looking for an experienced QA Manager with strong CLM (Contract Lifecycle Management) experience to join a high-caliber team working on a strategic project for a global customer in the banking sector.You will work closely with IT and Business stakeholders, helping ensure high-quality delivery across test environments, test data, and QA processes.What are we looking for? Proven experience as... [Adzuna 🔗]</description>
+    <pubDate>Sat, 19 Dec 2026 02:31:06 GMT</pubDate>
+    <guid isPermaLink="false">adzuna-6010431095</guid>
+  </item>
+  <item>
+    <title>Senior Engineering Manager — Nectar</title>
+    <link>https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217</link>
+    <description>About Us We&#x27;re living through a fundamental shift in how people discover, evaluate, and purchase products. The next generation doesn&#x27;t respond to traditional marketing -- they build relationships with brands through authentic social interactions, seek recommendations from communities they trust, and expect personalized experiences that feel human, not corporate. At Nectar, we&#x27;re building the AI-na... [RemoteOK 🌐]</description>
+    <pubDate>Fri, 18 Dec 2026 08:00:16 GMT</pubDate>
+    <guid isPermaLink="false">remoteok-1139217</guid>
+  </item>
+  <item>
+    <title>Engineering Manager, Architecture Engineering — GitLab</title>
+    <link>https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128</link>
+    <description>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int... [RemoteOK 🌐]</description>
+    <pubDate>Fri, 18 Dec 2026 03:00:07 GMT</pubDate>
+    <guid isPermaLink="false">remoteok-1139128</guid>
   </item>
   <item>
     <title>Scrum Master - 100% (f/m/d) — Julius Baer [📍 Madrid]</title>
@@ -216,7 +209,7 @@
   </item>
   <item>
     <title>Scrum Master — Alten España [📍 Madrid]</title>
-    <link>https://www.adzuna.es/details/6001411825?utm_medium=api&amp;utm_source=521e0734</link>
+    <link>https://www.adzuna.es/land/ad/6001411825?se=rKwoAaz78RGgB57Ug9qx0Q&amp;utm_medium=api&amp;utm_source=521e0734&amp;v=F8701E717A3A58D334CFC6859672AFEDD4E68852</link>
     <description>En ALTEN Spain tenemos claro que el éxito de nuestros proyectos se debe a las personas que forman nuestro equipo. Por eso, si tienes al menos 6 años de experiencia como Scrum Master en entornos IT exigentes, nos comprometemos a impulsar tu talento, satisfacer tus expectativas laborales y hacerte sentir como en casa. ¿Quieres construir hoy el mundo de mañana? ¡Sigue leyendo! ¿Cuáles serán tus funci... [Adzuna 🔗]</description>
     <pubDate>Sat, 12 Dec 2026 17:06:06 GMT</pubDate>
     <guid isPermaLink="false">adzuna-6001411825</guid>
@@ -229,32 +222,11 @@
     <guid isPermaLink="false">adzuna-6000057069</guid>
   </item>
   <item>
-    <title>Product Owner / Scrum Master | Remoto — Knowmad Mood [📍 Madrid]</title>
-    <link>https://www.adzuna.es/details/5988244462?utm_medium=api&amp;utm_source=521e0734</link>
-    <description>We are knowmad mood! Somos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Formado por más de 3.000 personas creativas, digitales e innovadoras conectadas a un propósito y capaces de generar conexiones con personas de todo el mundo. Un equipo responsable, flexible y con alta capacidad de adaptación a las necesidades de nuestros clientes y de... [Adzuna 🔗]</description>
-    <pubDate>Thu, 03 Dec 2026 17:12:04 GMT</pubDate>
-    <guid isPermaLink="false">adzuna-5988244462</guid>
-  </item>
-  <item>
     <title>Senior Test Engineer — Initiumsoft [📍 Madrid]</title>
     <link>https://www.adzuna.es/details/5981634223?utm_medium=api&amp;utm_source=521e0734</link>
     <description>Lidera la estrategia de aseguramiento de calidad en iniciativas globales En Initium Software conectamos al mejor talento tcnico con los proyectos ms desafiantes e innovadores del mercado. No somos una consultora tradicional; somos socios estratgicos que creemos en el impacto real a travs de la tecnologa. Como Senior Test Engineer, liderars la estrategia de testing y la adopcin de mejores prcticas ... [Adzuna 🔗]</description>
     <pubDate>Sat, 28 Nov 2026 10:43:21 GMT</pubDate>
     <guid isPermaLink="false">adzuna-5981634223</guid>
-  </item>
-  <item>
-    <title>Engineering Manager, Ads Product Catalogs — reddit [📍 ]</title>
-    <link>https://www.arbeitnow.co.uk/jobs/companies/reddit/engineering-manager-ads-product-catalogs-164752</link>
-    <description>&amp;lt;div class=&amp;quot;content-intro&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;c-message_kit__blocks c-message_kit__blocks--rich_text&amp;quot;&amp;gt; &amp;lt;div class=&amp;quot;c-message__message_blocks c-message__message_blocks--rich_text&amp;quot; data-qa=&amp;quot;message-text&amp;quot;&amp;gt; &amp;lt;div class=&amp;quot;p-block_kit_renderer&amp;quot; data-qa=&amp;quot;block-kit-renderer&amp;quot;&amp;gt; &amp;lt;div class=&amp;quot;p-block_kit_renderer__block_wrapper ... [Arbeitnow]</description>
-    <pubDate>Fri, 18 Dec 2026 12:55:17 GMT</pubDate>
-    <guid isPermaLink="false">arbeitnow-engineering-manager-ads-product-catalogs-164752</guid>
-  </item>
-  <item>
-    <title>Engineering Manager, Ads Product Catalogs — reddit [📍 ]</title>
-    <link>https://www.arbeitnow.nl/jobs/companies/reddit/engineering-manager-ads-product-catalogs-276676</link>
-    <description>&amp;lt;div class=&amp;quot;content-intro&amp;quot;&amp;gt;&amp;lt;div class=&amp;quot;c-message_kit__blocks c-message_kit__blocks--rich_text&amp;quot;&amp;gt; &amp;lt;div class=&amp;quot;c-message__message_blocks c-message__message_blocks--rich_text&amp;quot; data-qa=&amp;quot;message-text&amp;quot;&amp;gt; &amp;lt;div class=&amp;quot;p-block_kit_renderer&amp;quot; data-qa=&amp;quot;block-kit-renderer&amp;quot;&amp;gt; &amp;lt;div class=&amp;quot;p-block_kit_renderer__block_wrapper ... [Arbeitnow]</description>
-    <pubDate>Fri, 18 Dec 2026 12:55:17 GMT</pubDate>
-    <guid isPermaLink="false">arbeitnow-engineering-manager-ads-product-catalogs-276676</guid>
   </item>
   </channel>
 </rss>
